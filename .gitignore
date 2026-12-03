@@ -1,0 +1,20 @@
+# 编译输出
+*.class
+out/
+bin/
+
+# 运行时生成的数据文件（如需保留示例数据可注释掉下一行）
+data.csv
+
+# Eclipse / IDE 配置文件
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
